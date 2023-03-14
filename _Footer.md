@@ -1,4 +1,0 @@
--Maria Yulieth Osorio Jaramillo
--Sara goez 
--Brenda tatiana Jaramillo
--Sara Alvares
